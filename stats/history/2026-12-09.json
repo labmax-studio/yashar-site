@@ -1,0 +1,293 @@
+{
+  "version": 1,
+  "country": "IL",
+  "generatedAt": "2026-12-09T17:18:17.816Z",
+  "date": "2026-12-09",
+  "totals": {
+    "jobs": 919,
+    "companies": 72,
+    "inCountry": 834,
+    "remote": 85,
+    "ageCoverage": 0.9173014145810664
+  },
+  "cities": {
+    "top": [
+      {
+        "id": "a962c2b1-6f68-4928-b56d-626c22395e02",
+        "name_local": "תל אביב-יפו",
+        "name_en": "Tel Aviv-Yafo",
+        "jobs": 477
+      },
+      {
+        "id": "12d97f6b-6a29-42b9-b713-2d02bec6d628",
+        "name_local": "רמת גן",
+        "name_en": "Ramat Gan",
+        "jobs": 72
+      },
+      {
+        "id": "6a28b9c3-c0d2-467b-809f-3d31738b5bd6",
+        "name_local": "ירושלים",
+        "name_en": "Jerusalem",
+        "jobs": 60
+      },
+      {
+        "id": "7d6ca1fe-d33e-49e9-acb0-f01ea0462166",
+        "name_local": "הרצליה",
+        "name_en": "Herzliya",
+        "jobs": 54
+      },
+      {
+        "id": "85c3a821-addf-4678-bea6-849e9da70ea1",
+        "name_local": "נתניה",
+        "name_en": "Netanya",
+        "jobs": 27
+      },
+      {
+        "id": "fe5a070e-7b35-47ed-a6d0-bf59764597ec",
+        "name_local": "חיפה",
+        "name_en": "Haifa",
+        "jobs": 25
+      },
+      {
+        "id": "23c7e84b-6953-4450-b02a-d7fc59ec7556",
+        "name_local": "פתח תקווה",
+        "name_en": "Petah Tikva",
+        "jobs": 23
+      },
+      {
+        "id": "adfea808-e55e-4970-8feb-aea48f1547b0",
+        "name_local": "רעננה",
+        "name_en": "Ra'anana",
+        "jobs": 16
+      },
+      {
+        "id": "08fab56b-9db7-4f54-a97f-9deb349e16ae",
+        "name_local": "גבעתיים",
+        "name_en": "Givatayim",
+        "jobs": 5
+      }
+    ],
+    "other": {
+      "cities": 6,
+      "jobs": 12
+    },
+    "unspecified": 84
+  },
+  "professions": [
+    {
+      "id": "software",
+      "jobs": 199,
+      "companies": 46,
+      "dated": 175,
+      "medianDays": 74,
+      "reopenedShare": 0.09547738693467336
+    },
+    {
+      "id": "data_ml_ai",
+      "jobs": 101,
+      "companies": 32,
+      "dated": 98,
+      "medianDays": 66,
+      "reopenedShare": 0.21782178217821782
+    },
+    {
+      "id": "security",
+      "jobs": 88,
+      "companies": 33,
+      "dated": 83,
+      "medianDays": 83,
+      "reopenedShare": 0.125
+    },
+    {
+      "id": "devops_infra",
+      "jobs": 80,
+      "companies": 30,
+      "dated": 73,
+      "medianDays": 84,
+      "reopenedShare": 0.0625
+    },
+    {
+      "id": "product",
+      "jobs": 76,
+      "companies": 36,
+      "dated": 67,
+      "medianDays": 40,
+      "reopenedShare": 0.05263157894736842
+    },
+    {
+      "id": "logistics_retail",
+      "jobs": 59,
+      "companies": 3,
+      "dated": 58,
+      "medianDays": null,
+      "reopenedShare": null
+    },
+    {
+      "id": "operations",
+      "jobs": 52,
+      "companies": 22,
+      "dated": 48,
+      "medianDays": 48,
+      "reopenedShare": 0.23076923076923078
+    },
+    {
+      "id": "customer_solutions",
+      "jobs": 51,
+      "companies": 30,
+      "dated": 45,
+      "medianDays": 49,
+      "reopenedShare": 0.058823529411764705
+    },
+    {
+      "id": "sales",
+      "jobs": 40,
+      "companies": 16,
+      "dated": 38,
+      "medianDays": 48,
+      "reopenedShare": 0.125
+    },
+    {
+      "id": "data_analytics",
+      "jobs": 33,
+      "companies": 19,
+      "dated": 33,
+      "medianDays": 72,
+      "reopenedShare": 0.18181818181818182
+    },
+    {
+      "id": "marketing",
+      "jobs": 27,
+      "companies": 16,
+      "dated": 22,
+      "medianDays": 32,
+      "reopenedShare": 0
+    },
+    {
+      "id": "finance",
+      "jobs": 23,
+      "companies": 16,
+      "dated": 21,
+      "medianDays": 38,
+      "reopenedShare": 0
+    },
+    {
+      "id": "design",
+      "jobs": 15,
+      "companies": 11,
+      "dated": 15,
+      "medianDays": 46,
+      "reopenedShare": 0.06666666666666667
+    },
+    {
+      "id": "hr",
+      "jobs": 15,
+      "companies": 12,
+      "dated": 14,
+      "medianDays": 31,
+      "reopenedShare": 0.2
+    },
+    {
+      "id": "qa",
+      "jobs": 14,
+      "companies": 5,
+      "dated": 13,
+      "medianDays": null,
+      "reopenedShare": null
+    },
+    {
+      "id": "frontend",
+      "jobs": 12,
+      "companies": 9,
+      "dated": 9,
+      "medianDays": null,
+      "reopenedShare": null
+    },
+    {
+      "id": "legal_compliance",
+      "jobs": 6,
+      "companies": 6,
+      "dated": 6,
+      "medianDays": null,
+      "reopenedShare": null
+    },
+    {
+      "id": "other",
+      "jobs": 22,
+      "companies": 17,
+      "dated": 19,
+      "medianDays": 53,
+      "reopenedShare": 0.09090909090909091
+    },
+    {
+      "id": "general",
+      "jobs": 6,
+      "companies": 5,
+      "dated": 6,
+      "medianDays": null,
+      "reopenedShare": null
+    }
+  ],
+  "longestOpen": [
+    "devops_infra",
+    "security",
+    "software",
+    "data_analytics",
+    "data_ml_ai",
+    "customer_solutions",
+    "operations",
+    "sales",
+    "design",
+    "product",
+    "finance",
+    "marketing",
+    "hr"
+  ],
+  "companies": [
+    {
+      "name": "Mobileye",
+      "jobs": 144
+    },
+    {
+      "name": "Nebius",
+      "jobs": 98
+    },
+    {
+      "name": "Wolt",
+      "jobs": 61
+    },
+    {
+      "name": "monday.com",
+      "jobs": 51
+    },
+    {
+      "name": "Cato Networks",
+      "jobs": 38
+    },
+    {
+      "name": "Aidoc",
+      "jobs": 28
+    },
+    {
+      "name": "Wiz",
+      "jobs": 28
+    },
+    {
+      "name": "Upwind",
+      "jobs": 26
+    },
+    {
+      "name": "JFrog",
+      "jobs": 25
+    },
+    {
+      "name": "AppsFlyer",
+      "jobs": 23
+    }
+  ],
+  "thresholds": {
+    "minCityJobs": 5,
+    "minDated": 10,
+    "minCompanies": 5,
+    "median": "by_company"
+  }
+}
