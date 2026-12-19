@@ -1,14 +1,14 @@
 {
   "version": 1,
   "country": "IL",
-  "generatedAt": "2026-12-18T10:00:17.964Z",
-  "date": "2026-12-18",
+  "generatedAt": "2026-12-19T09:36:51.531Z",
+  "date": "2026-12-19",
   "totals": {
-    "jobs": 874,
+    "jobs": 877,
     "companies": 71,
-    "inCountry": 795,
-    "remote": 79,
-    "ageCoverage": 0.9462242562929062
+    "inCountry": 796,
+    "remote": 81,
+    "ageCoverage": 0.9464082098061574
   },
   "cities": {
     "top": [
@@ -16,7 +16,7 @@
         "id": "a962c2b1-6f68-4928-b56d-626c22395e02",
         "name_local": "תל אביב-יפו",
         "name_en": "Tel Aviv-Yafo",
-        "jobs": 470
+        "jobs": 471
       },
       {
         "id": "6a28b9c3-c0d2-467b-809f-3d31738b5bd6",
@@ -76,43 +76,43 @@
   "professions": [
     {
       "id": "software",
-      "jobs": 193,
+      "jobs": 195,
       "companies": 44,
-      "dated": 175,
-      "medianDays": 81,
-      "reopenedShare": 0.15544041450777202
+      "dated": 177,
+      "medianDays": 76,
+      "reopenedShare": 0.15384615384615385
     },
     {
       "id": "data_ml_ai",
       "jobs": 103,
       "companies": 31,
       "dated": 101,
-      "medianDays": 73,
+      "medianDays": 74,
       "reopenedShare": 0.21359223300970873
     },
     {
       "id": "security",
-      "jobs": 88,
+      "jobs": 89,
       "companies": 34,
-      "dated": 86,
-      "medianDays": 72,
-      "reopenedShare": 0.14772727272727273
+      "dated": 87,
+      "medianDays": 73,
+      "reopenedShare": 0.14606741573033707
     },
     {
       "id": "devops_infra",
       "jobs": 77,
       "companies": 29,
       "dated": 72,
-      "medianDays": 86,
+      "medianDays": 87,
       "reopenedShare": 0.05194805194805195
     },
     {
       "id": "product",
-      "jobs": 68,
+      "jobs": 67,
       "companies": 33,
-      "dated": 62,
-      "medianDays": 45,
-      "reopenedShare": 0.07352941176470588
+      "dated": 61,
+      "medianDays": 46,
+      "reopenedShare": 0.07462686567164178
     },
     {
       "id": "logistics_retail",
@@ -127,7 +127,7 @@
       "jobs": 45,
       "companies": 26,
       "dated": 44,
-      "medianDays": 59,
+      "medianDays": 60,
       "reopenedShare": 0.06666666666666667
     },
     {
@@ -135,7 +135,7 @@
       "jobs": 45,
       "companies": 20,
       "dated": 42,
-      "medianDays": 44,
+      "medianDays": 45,
       "reopenedShare": 0.2222222222222222
     },
     {
@@ -143,7 +143,7 @@
       "jobs": 36,
       "companies": 19,
       "dated": 36,
-      "medianDays": 75,
+      "medianDays": 76,
       "reopenedShare": 0.2222222222222222
     },
     {
@@ -151,7 +151,7 @@
       "jobs": 35,
       "companies": 15,
       "dated": 35,
-      "medianDays": 45,
+      "medianDays": 46,
       "reopenedShare": 0.11428571428571428
     },
     {
@@ -159,7 +159,7 @@
       "jobs": 22,
       "companies": 15,
       "dated": 21,
-      "medianDays": 52,
+      "medianDays": 53,
       "reopenedShare": 0.045454545454545456
     },
     {
@@ -167,7 +167,7 @@
       "jobs": 20,
       "companies": 16,
       "dated": 18,
-      "medianDays": 41,
+      "medianDays": 42,
       "reopenedShare": 0.1
     },
     {
@@ -175,7 +175,7 @@
       "jobs": 16,
       "companies": 13,
       "dated": 15,
-      "medianDays": 33,
+      "medianDays": 34,
       "reopenedShare": 0.1875
     },
     {
@@ -183,7 +183,7 @@
       "jobs": 14,
       "companies": 11,
       "dated": 14,
-      "medianDays": 35,
+      "medianDays": 36,
       "reopenedShare": 0.07142857142857142
     },
     {
@@ -191,7 +191,7 @@
       "jobs": 13,
       "companies": 8,
       "dated": 11,
-      "medianDays": 327,
+      "medianDays": 328,
       "reopenedShare": 0.07692307692307693
     },
     {
@@ -212,11 +212,11 @@
     },
     {
       "id": "other",
-      "jobs": 24,
+      "jobs": 25,
       "companies": 16,
-      "dated": 22,
-      "medianDays": 27,
-      "reopenedShare": 0.08333333333333333
+      "dated": 23,
+      "medianDays": 28,
+      "reopenedShare": 0.08
     },
     {
       "id": "general",
@@ -250,7 +250,7 @@
     },
     {
       "name": "Nebius",
-      "jobs": 95
+      "jobs": 97
     },
     {
       "name": "Wolt",
