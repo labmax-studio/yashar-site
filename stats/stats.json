@@ -1,14 +1,14 @@
 {
   "version": 1,
   "country": "IL",
-  "generatedAt": "2026-12-19T09:36:51.531Z",
-  "date": "2026-12-19",
+  "generatedAt": "2026-12-20T09:42:40.052Z",
+  "date": "2026-12-20",
   "totals": {
-    "jobs": 877,
+    "jobs": 880,
     "companies": 71,
-    "inCountry": 796,
+    "inCountry": 799,
     "remote": 81,
-    "ageCoverage": 0.9464082098061574
+    "ageCoverage": 0.946590909090909
   },
   "cities": {
     "top": [
@@ -16,7 +16,7 @@
         "id": "a962c2b1-6f68-4928-b56d-626c22395e02",
         "name_local": "תל אביב-יפו",
         "name_en": "Tel Aviv-Yafo",
-        "jobs": 471
+        "jobs": 474
       },
       {
         "id": "6a28b9c3-c0d2-467b-809f-3d31738b5bd6",
@@ -76,18 +76,18 @@
   "professions": [
     {
       "id": "software",
-      "jobs": 195,
+      "jobs": 196,
       "companies": 44,
-      "dated": 177,
-      "medianDays": 76,
-      "reopenedShare": 0.15384615384615385
+      "dated": 178,
+      "medianDays": 77,
+      "reopenedShare": 0.15816326530612246
     },
     {
       "id": "data_ml_ai",
       "jobs": 103,
       "companies": 31,
       "dated": 101,
-      "medianDays": 74,
+      "medianDays": 75,
       "reopenedShare": 0.21359223300970873
     },
     {
@@ -95,23 +95,23 @@
       "jobs": 89,
       "companies": 34,
       "dated": 87,
-      "medianDays": 73,
+      "medianDays": 74,
       "reopenedShare": 0.14606741573033707
     },
     {
       "id": "devops_infra",
-      "jobs": 77,
+      "jobs": 78,
       "companies": 29,
-      "dated": 72,
-      "medianDays": 87,
-      "reopenedShare": 0.05194805194805195
+      "dated": 73,
+      "medianDays": 91,
+      "reopenedShare": 0.0641025641025641
     },
     {
       "id": "product",
       "jobs": 67,
       "companies": 33,
       "dated": 61,
-      "medianDays": 46,
+      "medianDays": 47,
       "reopenedShare": 0.07462686567164178
     },
     {
@@ -127,7 +127,7 @@
       "jobs": 45,
       "companies": 26,
       "dated": 44,
-      "medianDays": 60,
+      "medianDays": 61,
       "reopenedShare": 0.06666666666666667
     },
     {
@@ -135,23 +135,23 @@
       "jobs": 45,
       "companies": 20,
       "dated": 42,
-      "medianDays": 45,
+      "medianDays": 46,
       "reopenedShare": 0.2222222222222222
     },
     {
       "id": "data_analytics",
-      "jobs": 36,
+      "jobs": 37,
       "companies": 19,
-      "dated": 36,
-      "medianDays": 76,
-      "reopenedShare": 0.2222222222222222
+      "dated": 37,
+      "medianDays": 77,
+      "reopenedShare": 0.21621621621621623
     },
     {
       "id": "sales",
       "jobs": 35,
       "companies": 15,
       "dated": 35,
-      "medianDays": 46,
+      "medianDays": 47,
       "reopenedShare": 0.11428571428571428
     },
     {
@@ -159,7 +159,7 @@
       "jobs": 22,
       "companies": 15,
       "dated": 21,
-      "medianDays": 53,
+      "medianDays": 54,
       "reopenedShare": 0.045454545454545456
     },
     {
@@ -167,7 +167,7 @@
       "jobs": 20,
       "companies": 16,
       "dated": 18,
-      "medianDays": 42,
+      "medianDays": 43,
       "reopenedShare": 0.1
     },
     {
@@ -175,7 +175,7 @@
       "jobs": 16,
       "companies": 13,
       "dated": 15,
-      "medianDays": 34,
+      "medianDays": 35,
       "reopenedShare": 0.1875
     },
     {
@@ -183,7 +183,7 @@
       "jobs": 14,
       "companies": 11,
       "dated": 14,
-      "medianDays": 36,
+      "medianDays": 37,
       "reopenedShare": 0.07142857142857142
     },
     {
@@ -191,7 +191,7 @@
       "jobs": 13,
       "companies": 8,
       "dated": 11,
-      "medianDays": 328,
+      "medianDays": 329,
       "reopenedShare": 0.07692307692307693
     },
     {
@@ -215,7 +215,7 @@
       "jobs": 25,
       "companies": 16,
       "dated": 23,
-      "medianDays": 28,
+      "medianDays": 29,
       "reopenedShare": 0.08
     },
     {
@@ -258,7 +258,7 @@
     },
     {
       "name": "monday.com",
-      "jobs": 50
+      "jobs": 51
     },
     {
       "name": "Cato Networks",
