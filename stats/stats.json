@@ -1,14 +1,14 @@
 {
   "version": 1,
   "country": "IL",
-  "generatedAt": "2026-12-25T11:01:37.435Z",
-  "date": "2026-12-25",
+  "generatedAt": "2026-12-26T10:33:51.586Z",
+  "date": "2026-12-26",
   "totals": {
-    "jobs": 770,
+    "jobs": 769,
     "companies": 70,
-    "inCountry": 688,
+    "inCountry": 687,
     "remote": 82,
-    "ageCoverage": 0.9415584415584416
+    "ageCoverage": 0.9427828348504551
   },
   "cities": {
     "top": [
@@ -28,7 +28,7 @@
         "id": "12d97f6b-6a29-42b9-b713-2d02bec6d628",
         "name_local": "רמת גן",
         "name_en": "Ramat Gan",
-        "jobs": 33
+        "jobs": 32
       },
       {
         "id": "85c3a821-addf-4678-bea6-849e9da70ea1",
@@ -76,18 +76,18 @@
   "professions": [
     {
       "id": "software",
-      "jobs": 162,
+      "jobs": 161,
       "companies": 45,
       "dated": 144,
-      "medianDays": 77,
-      "reopenedShare": 0.1419753086419753
+      "medianDays": 78,
+      "reopenedShare": 0.14285714285714285
     },
     {
       "id": "security",
       "jobs": 93,
       "companies": 36,
       "dated": 91,
-      "medianDays": 60,
+      "medianDays": 61,
       "reopenedShare": 0.15053763440860216
     },
     {
@@ -95,7 +95,7 @@
       "jobs": 69,
       "companies": 29,
       "dated": 68,
-      "medianDays": 81,
+      "medianDays": 82,
       "reopenedShare": 0.15942028985507245
     },
     {
@@ -103,7 +103,7 @@
       "jobs": 68,
       "companies": 31,
       "dated": 62,
-      "medianDays": 41,
+      "medianDays": 42,
       "reopenedShare": 0.10294117647058823
     },
     {
@@ -111,7 +111,7 @@
       "jobs": 66,
       "companies": 27,
       "dated": 62,
-      "medianDays": 56,
+      "medianDays": 57,
       "reopenedShare": 0.030303030303030304
     },
     {
@@ -127,7 +127,7 @@
       "jobs": 37,
       "companies": 21,
       "dated": 35,
-      "medianDays": 69,
+      "medianDays": 70,
       "reopenedShare": 0.1891891891891892
     },
     {
@@ -135,7 +135,7 @@
       "jobs": 36,
       "companies": 16,
       "dated": 35,
-      "medianDays": 64,
+      "medianDays": 65,
       "reopenedShare": 0.16666666666666666
     },
     {
@@ -143,7 +143,7 @@
       "jobs": 36,
       "companies": 24,
       "dated": 35,
-      "medianDays": 70,
+      "medianDays": 71,
       "reopenedShare": 0.1111111111111111
     },
     {
@@ -151,7 +151,7 @@
       "jobs": 30,
       "companies": 17,
       "dated": 29,
-      "medianDays": 46,
+      "medianDays": 47,
       "reopenedShare": 0.26666666666666666
     },
     {
@@ -159,7 +159,7 @@
       "jobs": 22,
       "companies": 14,
       "dated": 20,
-      "medianDays": 26,
+      "medianDays": 27,
       "reopenedShare": 0.045454545454545456
     },
     {
@@ -167,7 +167,7 @@
       "jobs": 19,
       "companies": 13,
       "dated": 19,
-      "medianDays": 51,
+      "medianDays": 52,
       "reopenedShare": 0.05263157894736842
     },
     {
@@ -175,7 +175,7 @@
       "jobs": 13,
       "companies": 11,
       "dated": 13,
-      "medianDays": 24,
+      "medianDays": 25,
       "reopenedShare": 0.15384615384615385
     },
     {
@@ -183,7 +183,7 @@
       "jobs": 12,
       "companies": 7,
       "dated": 10,
-      "medianDays": 253,
+      "medianDays": 254,
       "reopenedShare": 0.08333333333333333
     },
     {
@@ -191,7 +191,7 @@
       "jobs": 12,
       "companies": 9,
       "dated": 11,
-      "medianDays": 31,
+      "medianDays": 32,
       "reopenedShare": 0.16666666666666666
     },
     {
@@ -215,7 +215,7 @@
       "jobs": 24,
       "companies": 15,
       "dated": 22,
-      "medianDays": 30,
+      "medianDays": 31,
       "reopenedShare": 0.041666666666666664
     },
     {
