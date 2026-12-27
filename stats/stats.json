@@ -1,14 +1,14 @@
 {
   "version": 1,
   "country": "IL",
-  "generatedAt": "2026-12-26T10:33:51.586Z",
-  "date": "2026-12-26",
+  "generatedAt": "2026-12-27T10:40:57.651Z",
+  "date": "2026-12-27",
   "totals": {
-    "jobs": 769,
+    "jobs": 771,
     "companies": 70,
-    "inCountry": 687,
+    "inCountry": 689,
     "remote": 82,
-    "ageCoverage": 0.9427828348504551
+    "ageCoverage": 0.9429312581063554
   },
   "cities": {
     "top": [
@@ -16,7 +16,7 @@
         "id": "a962c2b1-6f68-4928-b56d-626c22395e02",
         "name_local": "תל אביב-יפו",
         "name_en": "Tel Aviv-Yafo",
-        "jobs": 461
+        "jobs": 463
       },
       {
         "id": "7d6ca1fe-d33e-49e9-acb0-f01ea0462166",
@@ -79,31 +79,31 @@
       "jobs": 161,
       "companies": 45,
       "dated": 144,
-      "medianDays": 78,
+      "medianDays": 79,
       "reopenedShare": 0.14285714285714285
     },
     {
       "id": "security",
-      "jobs": 93,
-      "companies": 36,
-      "dated": 91,
-      "medianDays": 61,
-      "reopenedShare": 0.15053763440860216
+      "jobs": 92,
+      "companies": 35,
+      "dated": 90,
+      "medianDays": 63,
+      "reopenedShare": 0.14130434782608695
     },
     {
       "id": "data_ml_ai",
-      "jobs": 69,
+      "jobs": 71,
       "companies": 29,
-      "dated": 68,
-      "medianDays": 82,
-      "reopenedShare": 0.15942028985507245
+      "dated": 70,
+      "medianDays": 75,
+      "reopenedShare": 0.15492957746478872
     },
     {
       "id": "product",
       "jobs": 68,
       "companies": 31,
       "dated": 62,
-      "medianDays": 42,
+      "medianDays": 43,
       "reopenedShare": 0.10294117647058823
     },
     {
@@ -111,7 +111,7 @@
       "jobs": 66,
       "companies": 27,
       "dated": 62,
-      "medianDays": 57,
+      "medianDays": 58,
       "reopenedShare": 0.030303030303030304
     },
     {
@@ -124,18 +124,18 @@
     },
     {
       "id": "data_analytics",
-      "jobs": 37,
-      "companies": 21,
-      "dated": 35,
-      "medianDays": 70,
-      "reopenedShare": 0.1891891891891892
+      "jobs": 38,
+      "companies": 22,
+      "dated": 36,
+      "medianDays": 77,
+      "reopenedShare": 0.21052631578947367
     },
     {
       "id": "sales",
       "jobs": 36,
       "companies": 16,
       "dated": 35,
-      "medianDays": 65,
+      "medianDays": 66,
       "reopenedShare": 0.16666666666666666
     },
     {
@@ -143,7 +143,7 @@
       "jobs": 36,
       "companies": 24,
       "dated": 35,
-      "medianDays": 71,
+      "medianDays": 72,
       "reopenedShare": 0.1111111111111111
     },
     {
@@ -151,7 +151,7 @@
       "jobs": 30,
       "companies": 17,
       "dated": 29,
-      "medianDays": 47,
+      "medianDays": 48,
       "reopenedShare": 0.26666666666666666
     },
     {
@@ -159,7 +159,7 @@
       "jobs": 22,
       "companies": 14,
       "dated": 20,
-      "medianDays": 27,
+      "medianDays": 28,
       "reopenedShare": 0.045454545454545456
     },
     {
@@ -167,7 +167,7 @@
       "jobs": 19,
       "companies": 13,
       "dated": 19,
-      "medianDays": 52,
+      "medianDays": 53,
       "reopenedShare": 0.05263157894736842
     },
     {
@@ -175,7 +175,7 @@
       "jobs": 13,
       "companies": 11,
       "dated": 13,
-      "medianDays": 25,
+      "medianDays": 26,
       "reopenedShare": 0.15384615384615385
     },
     {
@@ -183,7 +183,7 @@
       "jobs": 12,
       "companies": 7,
       "dated": 10,
-      "medianDays": 254,
+      "medianDays": 255,
       "reopenedShare": 0.08333333333333333
     },
     {
@@ -191,7 +191,7 @@
       "jobs": 12,
       "companies": 9,
       "dated": 11,
-      "medianDays": 32,
+      "medianDays": 33,
       "reopenedShare": 0.16666666666666666
     },
     {
@@ -215,7 +215,7 @@
       "jobs": 24,
       "companies": 15,
       "dated": 22,
-      "medianDays": 31,
+      "medianDays": 32,
       "reopenedShare": 0.041666666666666664
     },
     {
@@ -229,10 +229,10 @@
   ],
   "longestOpen": [
     "frontend",
-    "data_ml_ai",
     "software",
-    "customer_solutions",
     "data_analytics",
+    "data_ml_ai",
+    "customer_solutions",
     "sales",
     "security",
     "devops_infra",
