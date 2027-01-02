@@ -1,8 +1,8 @@
 {
   "version": 1,
   "country": "IL",
-  "generatedAt": "2027-01-01T11:47:24.098Z",
-  "date": "2027-01-01",
+  "generatedAt": "2027-01-02T10:46:08.383Z",
+  "date": "2027-01-02",
   "totals": {
     "jobs": 769,
     "companies": 72,
@@ -79,7 +79,7 @@
       "jobs": 162,
       "companies": 45,
       "dated": 146,
-      "medianDays": 69,
+      "medianDays": 70,
       "reopenedShare": 0.14814814814814814
     },
     {
@@ -87,7 +87,7 @@
       "jobs": 95,
       "companies": 36,
       "dated": 93,
-      "medianDays": 50,
+      "medianDays": 51,
       "reopenedShare": 0.14736842105263157
     },
     {
@@ -95,7 +95,7 @@
       "jobs": 71,
       "companies": 27,
       "dated": 66,
-      "medianDays": 49,
+      "medianDays": 50,
       "reopenedShare": 0.056338028169014086
     },
     {
@@ -103,7 +103,7 @@
       "jobs": 69,
       "companies": 29,
       "dated": 68,
-      "medianDays": 80,
+      "medianDays": 81,
       "reopenedShare": 0.15942028985507245
     },
     {
@@ -111,7 +111,7 @@
       "jobs": 64,
       "companies": 30,
       "dated": 58,
-      "medianDays": 48,
+      "medianDays": 49,
       "reopenedShare": 0.09375
     },
     {
@@ -127,7 +127,7 @@
       "jobs": 38,
       "companies": 18,
       "dated": 35,
-      "medianDays": 73,
+      "medianDays": 74,
       "reopenedShare": 0.15789473684210525
     },
     {
@@ -135,7 +135,7 @@
       "jobs": 37,
       "companies": 25,
       "dated": 35,
-      "medianDays": 57,
+      "medianDays": 58,
       "reopenedShare": 0.16216216216216217
     },
     {
@@ -143,7 +143,7 @@
       "jobs": 30,
       "companies": 21,
       "dated": 28,
-      "medianDays": 44,
+      "medianDays": 45,
       "reopenedShare": 0.1
     },
     {
@@ -151,7 +151,7 @@
       "jobs": 28,
       "companies": 15,
       "dated": 26,
-      "medianDays": 47,
+      "medianDays": 48,
       "reopenedShare": 0.25
     },
     {
@@ -159,7 +159,7 @@
       "jobs": 24,
       "companies": 14,
       "dated": 22,
-      "medianDays": 13,
+      "medianDays": 14,
       "reopenedShare": 0.08333333333333333
     },
     {
@@ -167,7 +167,7 @@
       "jobs": 19,
       "companies": 12,
       "dated": 19,
-      "medianDays": 54,
+      "medianDays": 55,
       "reopenedShare": 0.05263157894736842
     },
     {
@@ -175,7 +175,7 @@
       "jobs": 12,
       "companies": 10,
       "dated": 12,
-      "medianDays": 40,
+      "medianDays": 41,
       "reopenedShare": 0.16666666666666666
     },
     {
